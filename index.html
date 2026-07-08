@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+    <link rel="apple-touch-icon" href="/favicon.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ремонт квартир под ключ в Москве — СК СВАРОГ</title>
+  <meta name="description" content="Ремонт квартир под ключ в Москве от 2 700 ₽/м². Фиксированная смета, гарантия до 3 лет, бесплатный замер за 24 часа. 200+ объектов, 15 лет на рынке.">
+  <link rel="canonical" href="https://seo-svarog.ru/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --black: #0a0a0a;
+      --black2: #141414;
+      --gold: #C9A84C;
+      --gold-light: #e8c96a;
+      --cream: #f8f6f2;
+      --cream2: #f2ede4;
+      --ink: #1a1a1a;
+      --muted: #666;
+      --white: #ffffff;
+      --border: #e0d9ce;
+      --border-dark: #2a2520;
+    }
+    body { font-family: 'Inter', sans-serif; background: var(--cream); color: var(--ink); line-height: 1.65; overflow-x: hidden; }
+    a { text-decoration: none; }
+
+    /* ── NAV ── */
+    .nav { position: sticky; top: 0; z-index: 100; background: var(--black); border-bottom: 1px solid var(--border-dark); padding: 0 24px; }
+    .nav__inner { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; gap: 24px; height: 60px; }
+    .nav__logo { display: flex; align-items: center; gap: 10px; text-decoration: none; flex-shrink: 0; }
+    .nav__logo img { height: 36px; width: 36px; object-fit: cover; border-radius: 2px; }
+    .nav__logo-text { font-family: 'Playfair Display', serif; font-size: 16px; font-weight: 700; color: var(--white); letter-spacing: 0.03em; white-space: nowrap; }
+    .nav__logo-text span { color: var(--gold); }
+    .nav__links { display: flex; gap: 2px; flex: 1; flex-wrap: wrap; }
+    .nav__links a { color: #999; font-size: 13px; font-weight: 500; padding: 6px 9px; border-radius: 4px; transition: color 0.2s; white-space: nowrap; }
+    .nav__links a:hover { color: var(--white); }
+    .nav__phone { color: var(--white); font-size: 14px; font-weight: 600; margin-left: auto; white-space: nowrap; flex-shrink: 0; }
+
+    /* ── HERO ── */
+    .hero { background: var(--black); color: var(--white); padding: 64px 24px 72px; }
+    .hero__inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 380px; gap: 48px; align-items: center; }
+    .hero__photo { border-radius: 12px; overflow: hidden; height: 440px; }
+    .hero__photo img { width: 100%; height: 100%; object-fit: cover; object-position: center center; display: block; }
+    @media (max-width: 900px) { .hero__inner { grid-template-columns: 1fr; } .hero__photo { height: 280px; } }
+    @media (max-width: 600px) { .hero__photo { display: none; } }
+    .hero__label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.18em; color: var(--gold); margin-bottom: 20px; }
+    .hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(30px, 5vw, 54px); font-weight: 700; line-height: 1.15; margin-bottom: 8px; }
+    .hero__price { font-family: 'Playfair Display', serif; font-size: clamp(22px, 3.5vw, 38px); color: var(--gold); font-weight: 700; margin-bottom: 20px; }
+    .hero__sub { font-size: 16px; color: #bbb; max-width: 560px; margin-bottom: 36px; line-height: 1.7; }
+    .hero__btns { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn-primary { background: var(--gold); color: var(--black); font-family: 'Playfair Display', serif; font-size: 15px; font-weight: 700; padding: 15px 32px; border-radius: 6px; transition: background 0.2s; display: inline-block; }
+    .btn-primary:hover { background: var(--gold-light); }
+    .btn-outline { background: transparent; border: 1.5px solid rgba(255,255,255,0.3); color: var(--white); font-size: 15px; font-weight: 500; padding: 15px 32px; border-radius: 6px; transition: border-color 0.2s; display: inline-block; }
+    .btn-outline:hover { border-color: var(--gold); color: var(--gold); }
+
+    /* ── FACTS STRIP ── */
+    .facts { background: var(--gold); padding: 20px 24px; }
+    .facts__inner { max-width: 1100px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 8px 40px; justify-content: center; }
+    .fact { color: var(--black); text-align: center; }
+    .fact__num { font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 700; line-height: 1; }
+    .fact__label { font-size: 12px; font-weight: 500; opacity: 0.75; margin-top: 2px; }
+
+    /* ── SECTIONS ── */
+    .section { padding: 56px 24px; }
+    .section__inner { max-width: 1100px; margin: 0 auto; }
+    .section__tag { font-size: 11px; text-transform: uppercase; letter-spacing: 0.15em; color: var(--gold); margin-bottom: 10px; font-weight: 600; }
+    .section__title { font-family: 'Playfair Display', serif; font-size: clamp(22px, 3vw, 32px); font-weight: 700; margin-bottom: 32px; color: var(--ink); }
+    .section__title--white { color: var(--white); }
+
+    /* ── PRICES TABLE ── */
+    .prices-section { background: var(--white); }
+    .price-table { width: 100%; border-collapse: collapse; }
+    .price-table th { background: var(--black); color: var(--white); font-family: 'Playfair Display', serif; font-size: 13px; font-weight: 600; padding: 14px 16px; text-align: left; }
+    .price-table td { padding: 14px 16px; border-bottom: 1px solid var(--border); font-size: 15px; vertical-align: top; }
+    .price-table tr:last-child td { border-bottom: none; }
+    .price-table tr:nth-child(even) td { background: var(--cream2); }
+    .price-table .price { font-weight: 700; color: var(--gold); font-size: 16px; white-space: nowrap; }
+    .price-table .desc { color: var(--muted); font-size: 13px; margin-top: 3px; }
+    .price-note { font-size: 13px; color: var(--muted); margin-top: 16px; }
+    .price-cta { margin-top: 24px; }
+
+    /* ── ARTICLES GRID ── */
+    .articles-section { background: var(--cream2); }
+    .articles-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
+    .article-card { background: var(--white); border: 1px solid var(--border); border-radius: 12px; padding: 24px; display: flex; flex-direction: column; transition: border-color 0.2s, box-shadow 0.2s; }
+    .article-card:hover { border-color: var(--gold); box-shadow: 0 4px 20px rgba(0,0,0,0.07); }
+    .article-card__tag { font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--gold); font-weight: 600; margin-bottom: 10px; }
+    .article-card__title { font-family: 'Playfair Display', serif; font-size: 17px; font-weight: 700; color: var(--ink); margin-bottom: 10px; line-height: 1.3; }
+    .article-card__text { font-size: 14px; color: var(--muted); flex: 1; line-height: 1.6; margin-bottom: 16px; }
+    .article-card__link { font-size: 13px; font-weight: 600; color: var(--gold); display: flex; align-items: center; gap: 4px; }
+    .article-card__link:hover { color: var(--ink); }
+
+    /* ── CASES ── */
+    .cases-section { background: var(--white); }
+    .cases-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px; }
+    .case-card { background: var(--cream); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s; text-decoration: none; }
+    .case-card:hover { border-color: var(--gold); box-shadow: 0 6px 24px rgba(0,0,0,0.09); transform: translateY(-2px); }
+    .case-card__photo { width: 100%; aspect-ratio: 16/9; object-fit: cover; background: var(--cream2); display: block; }
+    .case-card__photo-placeholder { width: 100%; aspect-ratio: 16/9; background: linear-gradient(135deg, #1a1a1a 0%, #2a2520 100%); display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,0.25); font-size: 13px; }
+    .case-card__body { padding: 22px 24px 24px; flex: 1; display: flex; flex-direction: column; }
+    .case-card__tag { font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--gold); font-weight: 700; margin-bottom: 8px; }
+    .case-card__title { font-family: 'Playfair Display', serif; font-size: 17px; font-weight: 700; color: var(--ink); margin-bottom: 10px; line-height: 1.3; }
+    .case-card__meta { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-bottom: 12px; }
+    .case-card__meta-item { font-size: 12px; color: var(--muted); }
+    .case-card__meta-item strong { color: var(--ink); }
+    .case-card__text { font-size: 14px; color: var(--muted); flex: 1; line-height: 1.6; margin-bottom: 18px; }
+    .case-card__btn { display: inline-block; background: var(--gold); color: var(--black); font-family: 'Playfair Display', serif; font-size: 13px; font-weight: 700; padding: 11px 22px; border-radius: 6px; transition: background 0.2s; align-self: flex-start; }
+    .case-card__btn:hover { background: var(--gold-light); }
+
+    /* ── GUARANTEES ── */
+    .guarantee-section { background: var(--black); }
+    .guarantee-section .section__tag { color: var(--gold); }
+    .guarantees-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px; }
+    .guarantee-card { background: var(--black2); border: 1px solid var(--border-dark); border-radius: 12px; padding: 24px; }
+    .guarantee-card__icon { font-size: 28px; margin-bottom: 12px; }
+    .guarantee-card__title { font-family: 'Playfair Display', serif; font-size: 16px; font-weight: 700; color: var(--white); margin-bottom: 8px; }
+    .guarantee-card__text { font-size: 14px; color: #888; line-height: 1.6; }
+
+    /* ── CTA BLOCK ── */
+    .cta-section { background: var(--cream); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .cta-block { background: var(--black); border-radius: 16px; padding: 48px 40px; display: flex; align-items: center; justify-content: space-between; gap: 32px; flex-wrap: wrap; }
+    .cta-block__text h2 { font-family: 'Playfair Display', serif; font-size: clamp(20px, 3vw, 28px); font-weight: 700; color: var(--white); margin-bottom: 8px; }
+    .cta-block__text p { color: #aaa; font-size: 15px; }
+    .cta-block__actions { display: flex; flex-direction: column; gap: 12px; flex-shrink: 0; }
+    .btn-cta-gold { background: var(--gold); color: var(--black); font-family: 'Playfair Display', serif; font-size: 15px; font-weight: 700; padding: 15px 28px; border-radius: 6px; text-align: center; display: inline-block; transition: background 0.2s; white-space: nowrap; }
+    .btn-cta-gold:hover { background: var(--gold-light); }
+    .btn-cta-phone { color: var(--white); font-size: 15px; font-weight: 600; text-align: center; padding: 15px 28px; border: 1.5px solid rgba(255,255,255,0.2); border-radius: 6px; display: inline-block; transition: border-color 0.2s; }
+    .btn-cta-phone:hover { border-color: var(--gold); color: var(--gold); }
+
+    /* ── FOOTER ── */
+    footer { background: var(--black); color: #888; padding: 36px 24px 28px; border-top: 1px solid var(--border-dark); }
+    .footer__inner { max-width: 1100px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: flex-start; }
+    .footer__brand .logo { font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 700; color: var(--gold); margin-bottom: 6px; }
+    .footer__brand p { font-size: 13px; color: #666; }
+    .footer__contacts { font-size: 14px; }
+    .footer__contacts a { color: #888; }
+    .footer__contacts a:hover { color: var(--gold); }
+    .footer__contacts p { margin-bottom: 4px; }
+    .footer__bottom { width: 100%; border-top: 1px solid var(--border-dark); padding-top: 16px; margin-top: 8px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; font-size: 12px; color: #555; }
+    .footer__bottom a { color: #555; }
+    .footer__bottom a:hover { color: var(--gold); }
+
+    /* ── MOBILE ── */
+    .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+
+    @media (max-width: 768px) {
+      body { overflow-x: hidden; }
+      .nav__phone { display: none; }
+      .nav__links { gap: 0; overflow-x: auto; flex-wrap: nowrap; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+      .nav__links::-webkit-scrollbar { display: none; }
+      .nav__links a { font-size: 12px; padding: 5px 7px; }
+      .hero { padding: 40px 16px 48px; }
+      .section { padding: 40px 16px; }
+      .facts { padding: 16px; }
+      .facts__inner { gap: 6px 24px; }
+      .fact__num { font-size: 22px; }
+      .cta-block { padding: 28px 20px; }
+      .cta-block__actions { width: 100%; }
+      .btn-cta-gold, .btn-cta-phone { text-align: center; }
+      .footer__inner { flex-direction: column; gap: 16px; }
+      .price-table { font-size: 14px; min-width: 480px; }
+      .price-table th, .price-table td { padding: 10px 12px; }
+    }
+    @media (max-width: 480px) {
+      .articles-grid { grid-template-columns: 1fr; }
+      .guarantees-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+
+  <!-- Schema.org: LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "СК СВАРОГ",
+    "description": "Ремонт квартир под ключ в Москве и Московской области. Фиксированная смета в договоре, гарантия до 3 лет, бесплатный замер за 24 часа. 200+ объектов, 15 лет на рынке.",
+    "url": "https://seo-svarog.ru/",
+    "telephone": "+79091575832",
+    "priceRange": "от 2 700 ₽/м²",
+    "areaServed": {"@type": "City", "name": "Москва"},
+    "address": {"@type": "PostalAddress", "addressLocality": "Москва", "addressCountry": "RU"},
+    "foundingDate": "2010",
+    "numberOfEmployees": {"@type": "QuantitativeValue", "minValue": 10},
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Услуги ремонта квартир",
+      "itemListElement": [
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Ремонт квартир под ключ", "description": "Полный ремонт квартиры от 2 700 ₽/м²"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Капитальный ремонт", "description": "Полная замена коммуникаций и отделки от 12 000 ₽/м²"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Ремонт с материалами", "description": "Работы + все материалы от 14 500 ₽/м²"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Ремонт в новостройке", "description": "Черновой и чистовой ремонт от 11 500 ₽/м²"}}
+      ]
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "200",
+      "bestRating": "5"
+    }
+  }
+  </script>
+
+  <!-- Schema.org: FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Сколько стоит ремонт квартиры под ключ в Москве?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Косметический ремонт — от 2 700 ₽/м², капитальный — от 12 000 ₽/м², ремонт с материалами — от 14 500 ₽/м². Точная стоимость рассчитывается после бесплатного замера в течение 24 часов."}
+      },
+      {
+        "@type": "Question",
+        "name": "Может ли цена вырасти в процессе ремонта?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Нет. СК СВАРОГ фиксирует стоимость в договоре до начала работ. Цена не меняется без письменного согласования с заказчиком."}
+      },
+      {
+        "@type": "Question",
+        "name": "Сколько длится ремонт квартиры?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Ремонт 1-комнатной квартиры — от 30 дней, 2-комнатной — от 45 дней, 3-комнатной — от 60 дней. Сроки фиксируются в договоре."}
+      },
+      {
+        "@type": "Question",
+        "name": "Есть ли гарантия на ремонт?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Да, гарантия до 3 лет на все виды работ. Если выявлен дефект по вине компании — устраняем бесплатно."}
+      },
+      {
+        "@type": "Question",
+        "name": "Как происходит оплата ремонта?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Поэтапная оплата по договору. Полная предоплата не требуется. Каждый этап оплачивается после его завершения и приёмки."}
+      },
+      {
+        "@type": "Question",
+        "name": "Работаете ли вы по договору?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Да, только по официальному договору с фиксированной сметой. ООО «СК СВАРОГ» — юридическое лицо, работаем с физическими и юридическими лицами."}
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav__inner">
+    <a href="/" class="nav__logo">
+      <img src="/logo.jpg" alt="СК СВАРОГ">
+      <span class="nav__logo-text">СК <span>СВАРОГ</span></span>
+    </a>
+    <div class="nav__links">
+      <a href="/">Главная</a>
+      <a href="/stoimost-remonta/">Цены</a>
+      <a href="/remont-novostroki/">Новостройка</a>
+      <a href="/kapitalnyj-remont/">Капитальный</a>
+      <a href="/kak-vybrat-kompaniyu/">Как выбрать</a>
+    </div>
+    <a href="tel:+79091575832" class="nav__phone">+7 (909) 157-58-32</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero__inner">
+    <div class="hero__text">
+      <div class="hero__label">Москва и Московская область</div>
+      <h1>Ремонт квартир<br>под ключ в Москве</h1>
+      <div class="hero__price">от 2 700 ₽/м²</div>
+      <p class="hero__sub">Фиксированная смета в договоре — цена не вырастет. Бесплатный замер и расчёт за 24 часа. Гарантия до 3 лет на все работы.</p>
+      <div class="hero__btns">
+        <a href="https://t.me/Maksim_smarts_bot" class="btn-primary" target="_blank">Вызвать замерщика бесплатно</a>
+        <a href="/stoimost-remonta/" class="btn-outline">Посмотреть цены</a>
+      </div>
+    </div>
+    <div class="hero__photo">
+      <img src="/hero-photo.jpg" alt="Ремонт квартиры под ключ — СК СВАРОГ" loading="eager">
+    </div>
+  </div>
+</section>
+
+<!-- FACTS STRIP -->
+<div class="facts">
+  <div class="facts__inner">
+    <div class="fact">
+      <div class="fact__num">15 лет</div>
+      <div class="fact__label">на рынке Москвы</div>
+    </div>
+    <div class="fact">
+      <div class="fact__num">200+</div>
+      <div class="fact__label">объектов сдано</div>
+    </div>
+    <div class="fact">
+      <div class="fact__num">до 3 лет</div>
+      <div class="fact__label">гарантия на работы</div>
+    </div>
+    <div class="fact">
+      <div class="fact__num">24 часа</div>
+      <div class="fact__label">замер и смета</div>
+    </div>
+  </div>
+</div>
+
+<!-- PRICES -->
+<section class="section prices-section">
+  <div class="section__inner">
+    <div class="section__tag">Стоимость</div>
+    <h2 class="section__title">Цены на ремонт квартиры</h2>
+    <div class="table-wrap">
+    <table class="price-table">
+      <thead>
+        <tr>
+          <th>Вид ремонта</th>
+          <th>Цена от</th>
+          <th>Что включает</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <strong>Косметический ремонт</strong>
+            <div class="desc">обновить внешний вид без замены коммуникаций</div>
+          </td>
+          <td class="price">2 700 ₽/м²</td>
+          <td>обои, покраска, замена пола, плинтусы</td>
+        </tr>
+        <tr>
+          <td>
+            <strong>Ремонт в новостройке</strong>
+            <div class="desc">квартира с нуля, черновые + чистовые работы</div>
+          </td>
+          <td class="price">11 500 ₽/м²</td>
+          <td>стяжка, штукатурка, электрика, сантехника, отделка</td>
+        </tr>
+        <tr>
+          <td>
+            <strong>Капитальный ремонт</strong>
+            <div class="desc">полное обновление квартиры — электрика, сантехника, отделка</div>
+          </td>
+          <td class="price">12 000 ₽/м²</td>
+          <td>демонтаж, новая электрика, сантехника, черновые и чистовые работы</td>
+        </tr>
+        <tr>
+          <td>
+            <strong>Ремонт с материалами</strong>
+            <div class="desc">всё под ключ — работы и закупка материалов</div>
+          </td>
+          <td class="price">14 500 ₽/м²</td>
+          <td>работы + черновые и чистовые материалы</td>
+        </tr>
+        <tr>
+          <td>
+            <strong>Дизайнерский ремонт</strong>
+            <div class="desc">проект + авторская отделка + сложное освещение</div>
+          </td>
+          <td class="price">25 500 ₽/м²</td>
+          <td>дизайн-проект, нестандартные решения, контроль качества</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="price-note">* Цены указаны за 1 м². Точный расчёт — после бесплатного замера. В договоре цена фиксируется и не меняется.</p>
+    <div class="price-cta">
+      <a href="https://t.me/Maksim_smarts_bot" class="btn-primary" target="_blank">Получить смету бесплатно →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ARTICLES -->
+<section class="section articles-section">
+  <div class="section__inner">
+    <div class="section__tag">Полезные статьи</div>
+    <h2 class="section__title">Всё о ремонте квартиры в Москве</h2>
+    <div class="articles-grid">
+
+      <a href="/stoimost-remonta/" class="article-card">
+        <div class="article-card__tag">Цены</div>
+        <div class="article-card__title">Сколько стоит ремонт квартиры в Москве</div>
+        <div class="article-card__text">Разбираем цены по типам ремонта, считаем бюджет для 1-, 2- и 3-комнатных квартир. Таблица с реальными ценами СВАРОГ.</div>
+        <span class="article-card__link">Читать подробнее →</span>
+      </a>
+
+      <a href="/remont-novostroki/" class="article-card">
+        <div class="article-card__tag">Новостройка</div>
+        <div class="article-card__title">Ремонт в новостройке под ключ</div>
+        <div class="article-card__text">Что входит, сколько стоит, когда лучше начинать. Отличия White Box от свободной планировки и как правильно принять работу у застройщика.</div>
+        <span class="article-card__link">Читать подробнее →</span>
+      </a>
+
+      <a href="/kapitalnyj-remont/" class="article-card">
+        <div class="article-card__tag">Капитальный ремонт</div>
+        <div class="article-card__title">Капитальный ремонт квартиры в Москве</div>
+        <div class="article-card__text">Когда нужен капитальный ремонт, что в него входит, чем отличается от косметического. Стоимость для разных площадей.</div>
+        <span class="article-card__link">Читать подробнее →</span>
+      </a>
+
+      <a href="/remont-vtorichki/" class="article-card">
+        <div class="article-card__tag">Вторичка</div>
+        <div class="article-card__title">Ремонт вторичной квартиры под ключ</div>
+        <div class="article-card__text">Типичные проблемы во вторичке, правильный порядок работ и как не переплатить. Почему нельзя начинать с выбора обоев.</div>
+        <span class="article-card__link">Читать подробнее →</span>
+      </a>
+
+      <a href="/chto-vhodit-v-remont/" class="article-card">
+        <div class="article-card__tag">Под ключ</div>
+        <div class="article-card__title">Что входит в ремонт квартиры под ключ</div>
+        <div class="article-card__text">Полный список этапов и работ — от демонтажа до финальной уборки. Что может не входить в цену и как не попасть на скрытые доплаты.</div>
+        <span class="article-card__link">Читать подробнее →</span>
+      </a>
+
+      <a href="/remont-s-materialami/" class="article-card">
+        <div class="article-card__tag">С материалами</div>
+        <div class="article-card__title">Ремонт квартиры под ключ с материалами</div>
+        <div class="article-card__text">Когда выгодно включать материалы в цену, что должно быть в смете и как не получить «материалы включены» без расшифровки.</div>
+        <span class="article-card__link">Читать подробнее →</span>
+      </a>
+
+      <a href="/remont-2-komnatnoj/" class="article-card">
+        <div class="article-card__tag">Двухкомнатная</div>
+        <div class="article-card__title">Ремонт двухкомнатной квартиры под ключ</div>
+        <div class="article-card__text">От чего зависит цена ремонта двушки, реальные бюджеты и сроки. Косметический от 120 000 ₽, капитальный от 540 000 ₽.</div>
+        <span class="article-card__link">Читать подробнее →</span>
+      </a>
+
+      <a href="/kak-vybrat-kompaniyu/" class="article-card">
+        <div class="article-card__tag">Как выбрать</div>
+        <div class="article-card__title">Как выбрать компанию по ремонту квартиры</div>
+        <div class="article-card__text">10 вопросов, которые нужно задать подрядчику до подписания договора. Красные флаги и признаки надёжной компании.</div>
+        <span class="article-card__link">Читать подробнее →</span>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- CASES -->
+<section class="section cases-section">
+  <div class="section__inner">
+    <div class="section__tag">Кейсы</div>
+    <h2 class="section__title">Реальные объекты СК СВАРОГ</h2>
+    <div class="cases-grid">
+
+      <a href="/cases/remont-novostroki-1/" class="case-card">
+        <img src="/cases/remont-novostroki-1/photos/corridor.jpg" alt="Дизайнерский ремонт квартиры ЖК Ангелово Резидентс — коридор с LED" class="case-card__photo">
+        <div class="case-card__body">
+          <div class="case-card__tag">Новостройка · Дизайнерский ремонт</div>
+          <div class="case-card__title">3-комнатная квартира в ЖК «Ангелово Резидентс» — с нуля до дизайнерского результата</div>
+          <div class="case-card__meta">
+            <div class="case-card__meta-item"><strong>Площадь:</strong> 82,5 м²</div>
+            <div class="case-card__meta-item"><strong>Срок:</strong> 120 дней</div>
+            <div class="case-card__meta-item"><strong>Работы:</strong> 4 482 500 ₽</div>
+          </div>
+          <div class="case-card__text">Шумоизоляция пола, стен и потолка. Лапомойка с авторской плиткой. LED-освещение, фигурный фриз, три вида дизайнерской плитки. Сдали точно в срок.</div>
+          <span class="case-card__btn">Смотреть кейс →</span>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- GUARANTEES -->
+<section class="section guarantee-section">
+  <div class="section__inner">
+    <div class="section__tag">Гарантии</div>
+    <h2 class="section__title section__title--white">Почему выбирают СВАРОГ</h2>
+    <div class="guarantees-grid">
+      <div class="guarantee-card">
+        <div class="guarantee-card__icon">📋</div>
+        <div class="guarantee-card__title">Фиксированная смета</div>
+        <div class="guarantee-card__text">Цена прописана в договоре и не меняется до завершения работ. Никаких «нужно доплатить» в процессе.</div>
+      </div>
+      <div class="guarantee-card">
+        <div class="guarantee-card__icon">🛡️</div>
+        <div class="guarantee-card__title">Гарантия до 3 лет</div>
+        <div class="guarantee-card__text">Письменная гарантия на все виды работ. Выявили дефект по нашей вине — устраняем бесплатно.</div>
+      </div>
+      <div class="guarantee-card">
+        <div class="guarantee-card__icon">💳</div>
+        <div class="guarantee-card__title">Поэтапная оплата</div>
+        <div class="guarantee-card__text">Платите только за выполненные этапы. Не нужно отдавать всю сумму авансом до начала работ.</div>
+      </div>
+      <div class="guarantee-card">
+        <div class="guarantee-card__icon">📸</div>
+        <div class="guarantee-card__title">Фото и видео отчёты</div>
+        <div class="guarantee-card__text">Отчёты по каждому этапу — видите что происходит на объекте, даже если не можете приехать.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section cta-section">
+  <div class="section__inner">
+    <div class="cta-block">
+      <div class="cta-block__text">
+        <h2>Бесплатный замер<br>и смета за 24 часа</h2>
+        <p>Инженер приедет, оценит объём работ и подготовит<br>понятную смету — без скрытых доплат и обязательств</p>
+      </div>
+      <div class="cta-block__actions">
+        <a href="https://t.me/Maksim_smarts_bot" class="btn-cta-gold" target="_blank">Написать менеджеру →</a>
+        <a href="tel:+79091575832" class="btn-cta-phone">+7 (909) 157-58-32</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <div class="logo">СК СВАРОГ</div>
+      <p>Ремонт квартир под ключ<br>в Москве и Московской области</p>
+    </div>
+    <div class="footer__contacts">
+      <p><a href="tel:+79091575832">+7 (909) 157-58-32</a></p>
+      <p><a href="https://t.me/Maksim_smarts_bot" target="_blank">Telegram: @Maksim_smarts_bot</a></p>
+      <p><a href="https://xn--80ade7bjd.xn--80adxhks/" target="_blank">сварог.москва</a></p>
+    </div>
+    <div class="footer__contacts">
+      <p><a href="/stoimost-remonta/">Цены на ремонт</a></p>
+      <p><a href="/remont-novostroki/">Ремонт новостройки</a></p>
+      <p><a href="/kapitalnyj-remont/">Капитальный ремонт</a></p>
+      <p><a href="/remont-vtorichki/">Ремонт вторички</a></p>
+      <p><a href="/kak-vybrat-kompaniyu/">Как выбрать компанию</a></p>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2024 ООО «СК СВАРОГ»</span>
+      <a href="/politika/" target="_blank">Политика конфиденциальности</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

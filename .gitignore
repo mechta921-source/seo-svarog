@@ -1,0 +1,7 @@
+.vercel
+graphify-out/
+*.log
+.env
+_progress.md
+node_modules/
+.DS_Store

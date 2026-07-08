@@ -1,0 +1,12 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "seo.xn--80ade7bjd.xn--80adxhks" }],
+      "destination": "https://seo-svarog.ru/$1",
+      "permanent": true
+    }
+  ]
+}

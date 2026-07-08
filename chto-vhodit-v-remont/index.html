@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+    <link rel="apple-touch-icon" href="/favicon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Что входит в ремонт квартиры под ключ: список работ и этапы | СК СВАРОГ</title>
+<meta name="description" content="Полный список работ, которые входят в ремонт квартиры под ключ: демонтаж, электрика, сантехника, черновая и чистовая отделка. Узнайте, что должно быть в смете.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --black: #0a0a0a;
+  --gold: #C9A84C;
+  --gold-light: #e8c96a;
+  --cream: #f8f6f2;
+  --cream2: #f2ede4;
+  --ink: #1a1a1a;
+  --muted: #555;
+  --white: #ffffff;
+  --border: #e0d9ce;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Inter', sans-serif; background: var(--cream); color: var(--ink); font-size: 16px; line-height: 1.7; overflow-x: hidden; max-width: 100vw; }
+
+/* NAV */
+.nav {
+  position: sticky; top: 0; z-index: 100;
+  background: var(--black); border-bottom: 1px solid #222;
+  padding: 0 24px;
+}
+.nav__inner {
+  max-width: 1100px; margin: 0 auto;
+  display: flex; align-items: center; gap: 32px;
+  height: 60px;
+}
+.nav__logo { display: flex; align-items: center; gap: 10px; text-decoration: none; flex-shrink: 0; }
+.nav__logo img { height: 36px; width: 36px; object-fit: cover; border-radius: 2px; }
+.nav__logo-text { color: var(--white); font-family: 'Playfair Display', serif; font-size: 15px; font-weight: 600; letter-spacing: 0.5px; white-space: nowrap; }
+.nav__links { display: flex; gap: 4px; flex: 1; }
+.nav__links a {
+  color: #aaa; text-decoration: none; font-size: 13px; font-weight: 500;
+  padding: 6px 10px; border-radius: 4px; transition: color 0.2s, background 0.2s; white-space: nowrap;
+}
+.nav__links a:hover { color: var(--white); background: #1a1a1a; }
+.nav__links a.active { color: var(--gold); }
+.nav__phone { color: #888; font-size: 13px; margin-left: auto; white-space: nowrap; flex-shrink: 0; }
+
+/* HERO */
+.hero {
+  background: var(--black); color: var(--white);
+  padding: 40px 24px 44px;
+}
+.hero__inner { max-width: 1100px; margin: 0 auto; }
+.breadcrumb { font-size: 13px; color: #777; margin-bottom: 16px; }
+.breadcrumb a { color: #777; text-decoration: none; }
+.breadcrumb a:hover { color: var(--gold); }
+.breadcrumb span { margin: 0 6px; }
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(22px, 4vw, 38px);
+  font-weight: 700; line-height: 1.25;
+  max-width: 800px;
+}
+.hero h1 em { font-style: normal; color: var(--gold); }
+
+/* LAYOUT */
+.page-layout {
+  max-width: 1100px; margin: 0 auto;
+  display: grid; grid-template-columns: 1fr 300px; gap: 40px;
+  padding: 48px 24px; align-items: start;
+  width: 100%; overflow: hidden;
+}
+
+/* ARTICLE */
+.article { min-width: 0; overflow: hidden; }
+.article h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(18px, 3vw, 26px); font-weight: 700;
+  color: var(--ink); margin: 40px 0 16px; line-height: 1.3;
+}
+.article h2:first-child { margin-top: 0; }
+.article h3 {
+  font-size: 18px; font-weight: 600; color: var(--ink);
+  margin: 28px 0 12px;
+}
+.article p { margin-bottom: 16px; color: var(--ink); }
+.article ul, .article ol { padding-left: 20px; margin-bottom: 16px; }
+.article li { margin-bottom: 8px; color: var(--ink); }
+.article strong { font-weight: 600; }
+
+/* HIGHLIGHT BOX */
+.highlight {
+  background: var(--cream2); border-left: 3px solid var(--gold);
+  padding: 20px 24px; border-radius: 0 8px 8px 0;
+  margin: 28px 0;
+}
+.highlight p { margin: 0; font-size: 15px; }
+
+/* TABLE */
+.table-wrap { overflow-x: auto; margin: 24px 0; -webkit-overflow-scrolling: touch; }
+table { width: 100%; border-collapse: collapse; min-width: 480px; }
+th {
+  background: var(--black); color: var(--white);
+  font-family: 'Playfair Display', serif; font-size: 13px;
+  padding: 12px 16px; text-align: left; font-weight: 600;
+}
+td { padding: 12px 16px; border-bottom: 1px solid var(--border); font-size: 15px; vertical-align: top; }
+tr:nth-child(even) td { background: var(--cream2); }
+td strong { color: var(--gold); font-weight: 700; }
+
+/* STAGES */
+.stages { margin: 24px 0; }
+.stage {
+  display: flex; gap: 16px; margin-bottom: 20px;
+  padding: 20px; background: var(--white); border: 1px solid var(--border);
+  border-radius: 8px;
+}
+.stage__num {
+  width: 36px; height: 36px; background: var(--gold);
+  border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  font-family: 'Playfair Display', serif; font-size: 16px; font-weight: 700;
+  color: var(--black); flex-shrink: 0;
+}
+.stage__body h3 { margin: 0 0 6px; font-size: 16px; }
+.stage__body p { margin: 0; font-size: 15px; color: var(--muted); }
+
+/* FAQ */
+.faq { margin: 32px 0; }
+.faq-item { border-bottom: 1px solid var(--border); }
+.faq-q {
+  padding: 18px 0; cursor: pointer;
+  display: flex; justify-content: space-between; align-items: center;
+  font-size: 16px; font-weight: 500; color: var(--ink);
+  gap: 16px;
+}
+.faq-q:hover { color: var(--gold); }
+.faq-icon { font-size: 20px; flex-shrink: 0; color: var(--gold); transition: transform 0.3s; }
+.faq-a { padding: 0 0 18px; color: var(--muted); font-size: 15px; display: none; }
+.faq-item.open .faq-a { display: block; }
+.faq-item.open .faq-icon { transform: rotate(45deg); }
+
+/* SIDEBAR */
+.sidebar { position: sticky; top: 80px; }
+.sidebar-card {
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: 12px; padding: 24px; margin-bottom: 20px;
+}
+.sidebar-card h3 {
+  font-family: 'Playfair Display', serif; font-size: 17px;
+  font-weight: 700; margin-bottom: 12px; color: var(--ink);
+}
+.sidebar-card p { font-size: 14px; color: var(--muted); margin-bottom: 16px; }
+.btn-gold {
+  display: inline-block; background: var(--gold); color: var(--black);
+  font-weight: 600; font-size: 14px; padding: 12px 20px;
+  border-radius: 6px; text-decoration: none; text-align: center;
+  transition: background 0.2s; width: 100%;
+}
+.btn-gold:hover { background: var(--gold-light); }
+.sidebar-links { list-style: none; padding: 0; }
+.sidebar-links li { border-bottom: 1px solid var(--border); }
+.sidebar-links li:last-child { border: none; }
+.sidebar-links a {
+  display: block; padding: 10px 0; font-size: 14px; color: var(--ink);
+  text-decoration: none; transition: color 0.2s;
+}
+.sidebar-links a:hover { color: var(--gold); }
+.sidebar-links a.active { color: var(--gold); font-weight: 600; }
+.guarantee-list { list-style: none; padding: 0; }
+.guarantee-list li {
+  padding: 8px 0; font-size: 14px; color: var(--muted);
+  border-bottom: 1px solid var(--border); display: flex; gap: 8px;
+}
+.guarantee-list li:last-child { border: none; }
+.guarantee-list li::before { content: '✓'; color: var(--gold); font-weight: 700; flex-shrink: 0; }
+
+/* CTA BLOCK */
+.cta-block {
+  background: var(--black); color: var(--white);
+  padding: 48px 24px; text-align: center; margin-top: 48px;
+}
+.cta-block h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(20px, 3vw, 30px); font-weight: 700;
+  margin-bottom: 12px; color: var(--white);
+}
+.cta-block p { color: #bbb; font-size: 16px; margin-bottom: 28px; }
+.btn-cta {
+  display: inline-block; background: var(--gold); color: var(--black);
+  font-weight: 700; font-size: 16px; padding: 16px 36px;
+  border-radius: 6px; text-decoration: none; transition: background 0.2s;
+}
+.btn-cta:hover { background: var(--gold-light); }
+.cta-note { font-size: 13px; color: #666; margin-top: 12px; }
+
+/* READ ALSO */
+.read-also { padding: 48px 24px; background: var(--cream2); }
+.read-also__inner { max-width: 1100px; margin: 0 auto; }
+.read-also h2 {
+  font-family: 'Playfair Display', serif; font-size: 24px;
+  font-weight: 700; margin-bottom: 24px; color: var(--ink);
+}
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.card {
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: 12px; padding: 24px; text-decoration: none;
+  display: block; transition: border-color 0.2s, box-shadow 0.2s;
+}
+.card:hover { border-color: var(--gold); box-shadow: 0 4px 16px rgba(0,0,0,0.08); }
+.card h3 { font-family: 'Playfair Display', serif; font-size: 16px; color: var(--ink); margin-bottom: 8px; font-weight: 600; }
+.card p { font-size: 14px; color: var(--muted); }
+
+/* FOOTER */
+footer {
+  background: var(--black); color: #aaa;
+  padding: 32px 24px; text-align: center;
+}
+.footer__inner { max-width: 1100px; margin: 0 auto; }
+.footer__logo { font-family: 'Playfair Display', serif; font-size: 20px; color: var(--gold); font-weight: 700; margin-bottom: 8px; }
+footer p { font-size: 13px; margin-bottom: 4px; }
+footer a { color: #aaa; text-decoration: none; }
+footer a:hover { color: var(--gold); }
+
+/* MOBILE */
+@media (max-width: 768px) {
+  body { overflow-x: hidden; max-width: 100vw; }
+  .page-layout { grid-template-columns: 1fr; padding: 24px 16px; width: 100%; max-width: 100vw; overflow: hidden; }
+  .sidebar { display: none; }
+  .nav__phone { display: none; }
+  .nav__links { gap: 2px; }
+  .nav__links a { font-size: 12px; padding: 5px 7px; }
+  .hero { padding: 28px 16px 32px; }
+  .article { width: 100%; max-width: 100%; overflow: hidden; }
+  .article h2 { font-size: 20px; }
+  .table-wrap { overflow-x: auto; max-width: 100%; }
+  table { min-width: 420px; }
+  .cards { grid-template-columns: 1fr; }
+  .stage { flex-direction: column; gap: 10px; }
+  .stage__num { width: 30px; height: 30px; font-size: 14px; }
+}
+.policy-link { color: #888; text-decoration: none; } .policy-link:hover, .policy-link:active { color: #C9A84C; }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Что входит в ремонт квартиры под ключ: список работ и этапы",
+    "description": "Полный список работ при ремонте квартиры под ключ: демонтаж, черновые работы, электрика, сантехника, чистовая отделка. Этапы и что проверить у подрядчика.",
+    "url": "https://seo-svarog.ru/chto-vhodit-v-remont/",
+    "author": {"@type": "Organization", "name": "СК СВАРОГ"},
+    "publisher": {"@type": "Organization", "name": "СК СВАРОГ"},
+    "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://seo-svarog.ru/"},
+      {"@type": "ListItem", "position": 2, "name": "Что входит в ремонт", "item": "https://seo-svarog.ru/chto-vhodit-v-remont/"}
+    ]}
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@type": "Question", "name": "Что входит в ремонт квартиры под ключ?", "acceptedAnswer": {"@type": "Answer", "text": "Ремонт под ключ включает: демонтаж старой отделки, черновые работы (стяжка, штукатурка), замену электрики и сантехники, чистовую отделку стен/полов/потолков, установку дверей и плинтусов, финальную уборку."}},
+      {"@type": "Question", "name": "Что не входит в ремонт под ключ?", "acceptedAnswer": {"@type": "Answer", "text": "Как правило, не входят мебель, кухонный гарнитур, встроенная техника. Всё это обсуждается отдельно и при желании включается в договор."}},
+      {"@type": "Question", "name": "Обязательно ли менять электрику при ремонте?", "acceptedAnswer": {"@type": "Answer", "text": "В новостройке — как правило нет, достаточно развести розетки по плану. Во вторичке старше 20 лет — замена обязательна: алюминиевая проводка и старые автоматы создают пожарный риск."}},
+      {"@type": "Question", "name": "Можно ли сделать ремонт поэтапно?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Мы можем начать с черновых работ и электрики, затем перейти к чистовой отделке в удобное для вас время. Каждый этап фиксируется в договоре с отдельными сроками и оплатой."}}
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav__inner">
+    <a href="/" class="nav__logo">
+      <img src="/logo.jpg" alt="СК СВАРОГ">
+      <span class="nav__logo-text">СК СВАРОГ</span>
+    </a>
+    <div class="nav__links">
+      <a href="/">Главная</a>
+      <a href="/stoimost-remonta/">Цены</a>
+      <a href="/remont-novostroki/">Новостройка</a>
+      <a href="/kak-vybrat-kompaniyu/">Как выбрать</a>
+      <a href="/chto-vhodit-v-remont/" class="active">Под ключ</a>
+    </div>
+    <span class="nav__phone">+7 (909) 157-58-32</span>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="hero__inner">
+    <div class="breadcrumb">
+      <a href="/">Главная</a>
+      <span>›</span>
+      <span>Что входит в ремонт под ключ</span>
+    </div>
+    <h1>Что входит в ремонт квартиры<br><em>под ключ</em>: список работ и этапы</h1>
+  </div>
+</div>
+
+<div class="page-layout">
+  <article class="article">
+
+    <p>Ремонт квартиры под ключ — это когда подрядчик берёт на себя весь процесс: от замера и сметы до сдачи готовой квартиры.</p>
+
+    <p>Проблема в том, что разные компании вкладывают в это понятие разный смысл. У одних — полный комплекс с черновыми работами, электрикой, сантехникой и отделкой. У других — только часть работ, а всё остальное считается отдельно.</p>
+
+    <div class="highlight">
+      <p>Перед началом важно понять, что конкретно входит в ремонт под ключ — и как не попасть на скрытые доплаты.</p>
+    </div>
+
+    <h2>Что значит ремонт квартиры под ключ</h2>
+
+    <p>Ремонт под ключ — это когда клиент получает готовую квартиру, в которую можно заехать после завершения работ.</p>
+
+    <p>Подрядчик берёт на себя:</p>
+    <ul>
+      <li>замер квартиры и консультацию</li>
+      <li>составление подробной сметы</li>
+      <li>закупку или расчёт материалов</li>
+      <li>демонтаж старой отделки</li>
+      <li>черновые работы (выравнивание, стяжка, штукатурка)</li>
+      <li>электромонтажные работы</li>
+      <li>сантехнические работы</li>
+      <li>чистовую отделку</li>
+      <li>установку дверей и сантехники</li>
+      <li>финальную уборку и сдачу объекта</li>
+    </ul>
+
+    <p>Главная идея — клиенту не нужно самому искать мастеров, контролировать каждый этап и постоянно решать технические вопросы.</p>
+
+    <h2>Основные этапы ремонта под ключ</h2>
+
+    <div class="stages">
+      <div class="stage">
+        <div class="stage__num">1</div>
+        <div class="stage__body">
+          <h3>Замер и консультация</h3>
+          <p>Специалист приезжает на объект, оценивает состояние квартиры, делает замеры и уточняет пожелания. Без замера точную цену назвать невозможно — можно дать только ориентир.</p>
+        </div>
+      </div>
+      <div class="stage">
+        <div class="stage__num">2</div>
+        <div class="stage__body">
+          <h3>Составление сметы</h3>
+          <p>После замера составляется смета с видами работ, объёмами, стоимостью и этапами. Хорошая смета отвечает на главный вопрос клиента: за что именно я плачу?</p>
+        </div>
+      </div>
+      <div class="stage">
+        <div class="stage__num">3</div>
+        <div class="stage__body">
+          <h3>Демонтаж</h3>
+          <p>Нужен во вторичных квартирах или если в новостройке есть отделка от застройщика. Включает снятие старых покрытий, разбор конструкций и вынос мусора. Этот этап часто недооценивают.</p>
+        </div>
+      </div>
+      <div class="stage">
+        <div class="stage__num">4</div>
+        <div class="stage__body">
+          <h3>Черновые работы</h3>
+          <p>Основа ремонта. Не видна после завершения, но определяет качество всей квартиры: выравнивание стен, стяжка пола, штукатурка, шпаклёвка, гидроизоляция.</p>
+        </div>
+      </div>
+      <div class="stage">
+        <div class="stage__num">5</div>
+        <div class="stage__body">
+          <h3>Электрика</h3>
+          <p>Разводка кабелей, розетки, выключатели, освещение, электрощит. Важно продумать заранее: где будет техника, кровати, телевизор, кондиционер. Переделывать после отделки дорого.</p>
+        </div>
+      </div>
+      <div class="stage">
+        <div class="stage__num">6</div>
+        <div class="stage__body">
+          <h3>Сантехника</h3>
+          <p>Разводка труб, подключение воды, инсталляция, раковина, стиральная машина, полотенцесушитель. Ошибки здесь приводят к протечкам — нужен специалист, а не «универсал».</p>
+        </div>
+      </div>
+      <div class="stage">
+        <div class="stage__num">7</div>
+        <div class="stage__body">
+          <h3>Чистовая отделка</h3>
+          <p>Покраска, обои, плитка, ламинат, потолки, плинтусы, двери, светильники, сантехника. Именно здесь квартира начинает выглядеть готовой. Качество зависит от черновых работ.</p>
+        </div>
+      </div>
+    </div>
+
+    <h2>Что может не входить в ремонт под ключ</h2>
+
+    <p>Это нужно уточнять заранее. Часто отдельно считаются:</p>
+    <ul>
+      <li>дизайн-проект</li>
+      <li>чистовые материалы</li>
+      <li>мебель и техника</li>
+      <li>доставка и подъём материалов</li>
+      <li>вывоз мусора</li>
+      <li>согласование перепланировки</li>
+      <li>кондиционирование и сложное освещение</li>
+    </ul>
+
+    <p><strong>Перед подписанием договора нужно прямо спросить: что входит в цену, а что оплачивается отдельно?</strong></p>
+
+    <h2>Как не попасть на скрытые доплаты</h2>
+
+    <p>Проверьте три вещи:</p>
+    <ol>
+      <li><strong>Подробная смета.</strong> Не общая сумма, а список работ и объёмов.</li>
+      <li><strong>Договор.</strong> В нём должны быть сроки, стоимость, гарантия и порядок оплаты.</li>
+      <li><strong>Понятный состав работ.</strong> Заранее знайте, что входит в ремонт под ключ.</li>
+    </ol>
+
+    <div class="highlight">
+      <p>Если подрядчик говорит: «Разберёмся по ходу» — это плохой сигнал.</p>
+    </div>
+
+    <h2>Частые вопросы</h2>
+
+    <div class="faq">
+      <div class="faq-item">
+        <div class="faq-q">Ремонт под ключ включает материалы? <span class="faq-icon">+</span></div>
+        <div class="faq-a">Не всегда. Есть ремонт с материалами и без материалов. Это нужно отдельно прописывать в смете. В СК СВАРОГ вы сами выбираете — с материалами от 14 500 ₽/м² или без.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Сколько длится ремонт квартиры под ключ? <span class="faq-icon">+</span></div>
+        <div class="faq-a">Срок зависит от площади, состояния квартиры и сложности работ. Небольшая квартира — от 30–45 дней. Капитальный ремонт большой площади — дольше.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Можно ли жить в квартире во время ремонта? <span class="faq-icon">+</span></div>
+        <div class="faq-a">Иногда можно, если ремонт частичный. При капитальном ремонте под ключ лучше выехать — идут пыльные черновые работы, электрика и сантехника.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Что важнее всего проверить в смете? <span class="faq-icon">+</span></div>
+        <div class="faq-a">Проверьте: демонтаж, электрику, сантехнику, черновые работы, чистовую отделку и дополнительные расходы. Каждый пункт должен иметь объём и стоимость.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Чем ремонт под ключ отличается от частичного? <span class="faq-icon">+</span></div>
+        <div class="faq-a">При частичном ремонте вы берёте на себя часть работ или организацию. При ремонте под ключ — всё на подрядчике: от сметы до уборки. Вы просто принимаете готовую квартиру.</div>
+      </div>
+    </div>
+
+  </article>
+
+  <aside class="sidebar">
+    <div class="sidebar-card">
+      <h3>Бесплатный замер</h3>
+      <p>Приедем, оценим объём работ и рассчитаем смету за 24 часа</p>
+      <a href="https://t.me/Maksim_smarts_bot" class="btn-gold" target="_blank">Записаться на замер</a>
+    </div>
+
+    <div class="sidebar-card">
+      <h3>Статьи о ремонте</h3>
+      <ul class="sidebar-links">
+        <li><a href="/stoimost-remonta/">Сколько стоит ремонт</a></li>
+        <li><a href="/remont-novostroki/">Ремонт в новостройке</a></li>
+        <li><a href="/kak-vybrat-kompaniyu/">Как выбрать компанию</a></li>
+        <li><a href="/chto-vhodit-v-remont/" class="active">Что входит в ремонт под ключ</a></li>
+        <li><a href="/remont-s-materialami/">Ремонт с материалами</a></li>
+        <li><a href="/kapitalnyj-remont/">Капитальный ремонт</a></li>
+        <li><a href="/remont-vtorichki/">Ремонт вторички</a></li>
+        <li><a href="/remont-2-komnatnoj/">Ремонт двухкомнатной</a></li>
+      </ul>
+    </div>
+
+    <div class="sidebar-card">
+      <h3>Гарантии СВАРОГ</h3>
+      <ul class="guarantee-list">
+        <li>Фиксированная смета — цена не меняется</li>
+        <li>Договор с гарантией до 3 лет</li>
+        <li>Поэтапная оплата</li>
+        <li>Фото и видео отчёты</li>
+        <li>Бесплатный замер</li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+<div class="cta-block">
+  <h2>Получите понятную смету до начала ремонта</h2>
+  <p>Рассчитаем что входит в ремонт именно вашей квартиры — покажем этапы и объясним, где могут появиться лишние расходы</p>
+  <a href="https://t.me/Maksim_smarts_bot" class="btn-cta" target="_blank">Получить смету на ремонт</a>
+  <div class="cta-note">Замер бесплатно · Смета за 24 часа · Договор с фиксированной ценой</div>
+</div>
+
+<section class="read-also">
+  <div class="read-also__inner">
+    <h2>Читайте также</h2>
+    <div class="cards">
+      <a href="/stoimost-remonta/" class="card">
+        <h3>Сколько стоит ремонт квартиры</h3>
+        <p>Цены по типам ремонта, примеры бюджетов для разных площадей</p>
+      </a>
+      <a href="/remont-s-materialami/" class="card">
+        <h3>Ремонт с материалами</h3>
+        <p>Когда выгодно включать материалы в цену и что проверить в смете</p>
+      </a>
+      <a href="/kapitalnyj-remont/" class="card">
+        <h3>Капитальный ремонт</h3>
+        <p>Что входит, сколько стоит и когда он действительно нужен</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer__inner">
+    <div class="footer__logo">СК СВАРОГ</div>
+    <p>Ремонт квартир под ключ в Москве и МО</p>
+    <p>+7 (909) 157-58-32 · <a href="https://t.me/Maksim_smarts_bot" target="_blank">Написать в Telegram</a></p>
+    <p style="margin-top: 12px; font-size: 12px;">© 2024 ООО «СК СВАРОГ» · <a href="/">сварог.москва</a> · <a href="/politika/" target="_blank" class="policy-link">Политика конфиденциальности</a></p>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.faq-q').forEach(q => {
+  q.addEventListener('click', () => {
+    const item = q.closest('.faq-item');
+    item.classList.toggle('open');
+  });
+});
+</script>
+</body>
+</html>
